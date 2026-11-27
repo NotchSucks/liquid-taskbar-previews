@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Install (double-click me)
+Comment=Installs Liquid Taskbar Previews into Caelestia
+Icon=preferences-desktop-plasma
+Exec=sh -c "cd \\"\\$(dirname \\"\\$1\\")\\" && konsole -e ./install.sh --from-launcher || ./install.sh" sh %k
+Terminal=false

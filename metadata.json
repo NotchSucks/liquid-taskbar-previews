@@ -1,0 +1,25 @@
+{
+  "id": "liquid-taskbar-previews",
+  "name": "Liquid Taskbar Previews",
+  "description": "Bigger window previews when you hover an app on the taskbar (sized per screen), and a liquid animation: the preview rises out of the taskbar joined to it, then stretches, snaps free and floats just above it with its shadow.",
+  "icon": "icon.svg",
+  "version": "1.0.0",
+  "repository": "https://github.com/NotchSucks/liquid-taskbar-previews",
+  "caelestiaTested": "2.7.6",
+  "type": "quickshell",
+  "ui": "main.qml",
+  "author": {
+    "name": "NotchSucks",
+    "url": "https://github.com/NotchSucks"
+  },
+  "license": "MIT",
+  "keywords": ["taskbar", "dock", "preview", "hover", "animation", "liquid"],
+  "settings": [
+    { "id": "liquid", "label": "Liquid lift-off (preview floats above the taskbar)", "type": "toggle", "default": true },
+    { "id": "floatGap", "label": "How high it floats (px)", "type": "number", "default": 12, "min": 4, "max": 40, "step": 1 },
+    { "id": "smallBoost", "label": "Bigger on small screens (%)", "type": "number", "default": 20, "min": -50, "max": 200, "step": 5 },
+    { "id": "bigBoost", "label": "Bigger on big screens (%)", "type": "number", "default": 50, "min": -50, "max": 200, "step": 5 },
+    { "id": "bigScreenWidth", "label": "A screen counts as big from this width (px)", "type": "number", "default": 1920, "min": 800, "max": 7680, "step": 10 },
+    { "id": "textGrows", "label": "Text grows with the preview", "type": "toggle", "default": false }
+  ]
+}
