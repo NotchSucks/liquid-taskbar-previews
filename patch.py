@@ -34,7 +34,7 @@ import sys
 import tempfile
 
 TAG = "liquid-taskbar-previews"
-VERSION = "1"
+VERSION = "2"
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import heal  # noqa: E402  (self-repair when Caelestia changes a little)
@@ -96,7 +96,7 @@ OPS = [
         "    property real offsetScale: content.isDetached || content.hasCurrent ? 0 : 1\n",
         "    property real offsetScale: content.isDetached || content.hasCurrent ? 0 : 1\n"
         "    readonly property real liquidLiftT: LiquidDock.liftProgress(content.currentName, isHorizontal, content.isDetached, offsetScale)\n"
-        "    readonly property real liquidLift: LiquidDock.gap * liquidLiftT\n",
+        "    readonly property real liquidLift: LiquidDock.liftDistance(Config.border.smoothing) * liquidLiftT\n",
     ),
     (
         "modules/bar/popouts/ClipWrapper.qml",

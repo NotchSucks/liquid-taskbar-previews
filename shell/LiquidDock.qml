@@ -22,8 +22,19 @@ Singleton {
     property real floatGap: 12         // px between the taskbar and a floating preview
     property bool textGrows: false
 
-    /// How far a preview floats above the bar once it has lifted off (0 = stock).
+    /// The gap the user asked for (0 = stock, previews stay joined to the bar).
     readonly property real gap: root.active && root.liquid ? Math.max(0, root.floatGap) : 0
+
+    /// How far a preview actually moves off the bar. Caelestia's liquid surface
+    /// keeps two shapes fused while they are closer than about 0.6x its
+    /// smoothing (20 px by default), and the gap opens almost all at once just
+    /// past that, which is the snap. So the lift never stops short of 0.9x the
+    /// smoothing, or the preview would only ever look stuck to the bar.
+    function liftDistance(smoothing: real): real {
+        if (root.gap <= 0)
+            return 0;
+        return Math.max(root.gap, 0.9 * Math.max(0, smoothing));
+    }
 
     function smooth(e0: real, e1: real, x: real): real {
         const t = Math.max(0, Math.min(1, (x - e0) / (e1 - e0)));

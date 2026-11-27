@@ -6,7 +6,7 @@
 
 [![Caelestia KDE](https://img.shields.io/badge/Caelestia_KDE-2.7.6_tested-f1afff?style=for-the-badge&labelColor=1d1620)](https://github.com/caelestia-kde/caelestia)
 [![KDE Plasma](https://img.shields.io/badge/Plasma_6-1D99F3?logo=kde&logoColor=white&style=for-the-badge&labelColor=1d1620)](https://kde.org/plasma-desktop)
-[![Version](https://img.shields.io/badge/Version-1.0.0-f1afff?style=for-the-badge&labelColor=1d1620)](metadata.json)
+[![Version](https://img.shields.io/badge/Version-1.0.1-f1afff?style=for-the-badge&labelColor=1d1620)](metadata.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f1afff?style=for-the-badge&labelColor=1d1620)](LICENSE)
 
 </div>
@@ -50,7 +50,7 @@ the taskbar.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | Liquid lift-off | on | Off = previews stay joined to the taskbar like stock Caelestia (the bigger size still applies) |
-| How high it floats | 12 px | Gap between the taskbar and a floating preview |
+| How high it floats | 12 px | Gap between the taskbar and a floating preview. Never less than what it takes to come free of Caelestia's liquid join (about 18 px with default settings) |
 | Bigger on small screens | 20 % | Extra size on screens narrower than the "big" width |
 | Bigger on big screens | 50 % | Extra size on big screens |
 | A screen counts as big from | 1920 px | Screen width where "big" starts |
